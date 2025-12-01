@@ -1,0 +1,121 @@
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(135deg, #74b9ff, #a29bfe);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.container {
+  background: white;
+  padding: 40px;
+  border-radius: 15px;
+  box-shadow: 0px 4px 12px rgba(0,0,0,0.2);
+  width: 300px;
+  text-align: center;
+}
+
+h2 {
+  color: #2d3436;
+  margin-bottom: 20px;
+}
+
+input {
+  width: 90%;
+  padding: 10px;
+  margin: 8px 0;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+button {
+  width: 100%;
+  background: #0984e3;
+  color: white;
+  border: none;
+  padding: 10px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #74b9ff;
+}
+
+p {
+  font-size: 14px;
+}
+
+.msg {
+  color: red;
+  margin-top: 10px;
+}
+
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(135deg, #74b9ff, #a29bfe);
+  margin: 0;
+  padding: 0;
+  height: 100vh;
+}
+
+/* ==== NAVBAR ==== */
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 95%;
+  background-color: #2d3436;
+  color: white;
+  padding: 15px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.3);
+  z-index: 100;
+}
+
+.navbar h2 {
+  margin: 0;
+  font-size: 22px;
+  letter-spacing: 0.5px;
+  color:white;
+}
+
+.navbar .nav-right a,
+.navbar .nav-right span {
+  color: white;
+  text-decoration: none;
+  margin-left: 20px;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.navbar .btn {
+  background: #0984e3;
+  padding: 8px 15px;
+  border-radius: 6px;
+}
+
+.navbar .btn:hover {
+  background: #74b9ff;
+}
+
+/* ==== MAIN CONTENT ==== */
+.main-content {
+  text-align: center;
+  margin-top: 120px; /* Push down below navbar */
+}
+
+.main-content h1 {
+  color: #2d3436;
+  font-size: 30px;
+}
+
+.main-content p {
+  font-size: 16px;
+  color: #333;
+}
+
